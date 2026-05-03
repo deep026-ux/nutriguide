@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriGuide – AI Nutrition Assistant | Healthy Living Simplified</title>
+    <meta name="description"
+        content="NutriGuide is your personal AI-powered nutrition assistant providing expert guidance on weight loss, weight gain, and healthy eating.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">Nutri<span>Guide</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#bmi">BMI Info</a></li>
+                <li><a href="#chat">Chat</a></li>
+            </ul>
+        </nav>
+        <a href="#chat" class="btn btn-primary">Start Consultation</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>NutriGuide – AI Nutrition Assistant</h1>
+            <p>Empowering your journey to a healthier life through science-backed, AI-driven nutritional guidance.</p>
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-title">
+            <h2>About NutriGuide</h2>
+            <p>Revolutionizing healthy living with Artificial Intelligence.</p>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p>NutriGuide is an advanced AI nutrition assistant designed to help you navigate the complex world of diet
+                and health. Our purpose is to provide personalized, data-driven nutritional advice that fits your unique
+                lifestyle, helping you achieve your wellness goals with precision and ease.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>Tailored solutions for every nutritional need.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Weight Loss Guidance</h3>
+                <p>Personalized calorie tracking and metabolic optimization strategies to help you lose weight
+                    sustainably.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-dumbbell"></i>
+                <h3>Weight Gain Diet</h3>
+                <p>Muscle-focused meal plans and high-calorie nutritional guidance for healthy and effective weight
+                    gain.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-apple-whole"></i>
+                <h3>Healthy Eating Advice</h3>
+                <p>Learn the foundations of balanced nutrition, mindful eating, and how to fuel your body for peak
+                    performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Awareness Section -->
+    <section class="bmi-section" id="bmi">
+        <div class="bmi-grid">
+            <div>
+                <h2>BMI Awareness</h2>
+                <p style="margin: 1.5rem 0; opacity: 0.9;">Body Mass Index (BMI) is a simple index of weight-for-height
+                    that is commonly used to classify underweight, overweight and obesity in adults. Understanding your
+                    BMI is the first step toward a balanced lifestyle.</p>
+                <ul class="tips-list">
+                    <li><i class="fas fa-check-circle"></i> <strong>Hydration:</strong> Drink at least 8-10 glasses of
+                        water daily for metabolic health.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Portion Control:</strong> Use smaller plates to help
+                        manage calorie intake naturally.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Fiber Intake:</strong> Incorporate more whole grains
+                        and vegetables for better digestion.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Consistent Movement:</strong> Aim for at least 30
+                        minutes of physical activity 5 days a week.</li>
+                </ul>
+            </div>
+            <div style="text-align: center;">
+                <i class="fas fa-heart-pulse" style="font-size: 8rem; color: var(--primary);"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Section (Link + Info) -->
+    <section style="text-align:center; padding:40px;">
+        <h2>🤖 Ask SafeBite AI</h2>
+        <p>You can chat with our AI assistant to know about food safety.</p>
+
+        <!-- Button Link -->
+        <a href="https://www.chatbase.co/chatbot-iframe/uF-lFego90ehOFXMg_OXd" target="_blank"
+            style="background:#0a9396; color:white; padding:12px 20px; border-radius:6px; text-decoration:none;">
+            Open Chatbot in Full Screen
+        </a>
+    </section>
+
+    <!-- Floating Chat Button -->
+    <div id="chat-btn" onclick="toggleChat()">💬</div>
+
+    <!-- Chatbot Popup -->
+    <div id="chat-container">
+        <iframe src="https://www.chatbase.co/chatbot-iframe/uF-lFego90ehOFXMg_OXd" width="100%" height="100%"
+            frameborder="0">
+        </iframe>
+    </div>
+
+    <style>
+        #chat-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #0a9396;
+            color: white;
+            font-size: 22px;
+            padding: 15px;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        #chat-container {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            width: 350px;
+            height: 500px;
+            display: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+
+    <script>
+        function toggleChat() {
+            var chat = document.getElementById("chat-container");
+            chat.style.display = chat.style.display === "block" ? "none" : "block";
+        }
+    </script>
+</body>
+
+</html>
